@@ -1,5 +1,5 @@
 // MiraPlay Interface Aggregator
-// 生成时间: 2026-12-03T23:54:05.907840
+// 生成时间: 2026-12-04T13:03:41.901978
 // 合并源数: 2
 
 var index_config_default = {
